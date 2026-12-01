@@ -2,10 +2,7 @@ Strings/printreverse.c
 *.exe
 *.exe
 *.exe
-/Arrays1D
-/Arrays1D
-/Strings
-/Strings
+
 
 Arrays1D/functionarray.c
 Strings/printreverse.c
