@@ -11,7 +11,7 @@ int main () {
         if(str[i] >= 'A' && str[i] <= 'Z' || 
              str[i] >= 'a' && str[i] <= 'z'
         ){
-            str[j]  = str [i];
+            str[j]  = str[i];
             j++;
         }
 
