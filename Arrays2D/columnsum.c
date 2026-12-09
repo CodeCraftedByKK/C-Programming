@@ -23,8 +23,10 @@ int main () {
     int colSum = 0;
     for (int i = 0; i < 3; i++) {    // inner: rows
         colSum = colSum + arr[i][j];
+        
     }
-    printf("Column %d sum = %d\n", j, colSum);
+    printf("Column %d sum = %d\n", j+1, colSum);
+
 }
 
    
